@@ -15,7 +15,7 @@ export default function Login() {
 
     // Por enquanto, mock — na proxima aula conectaremos à API
     if (email === 'contato@technova.com' && senha === '123456') {
-      login({ id: 1, nome: 'TechNova Ltda', email }, 'token-mock');
+      login({ id: 1, nome: 'TechNova Soluções', email }, 'token-mock');
       navigate('/dashboard');
       return;
     }
